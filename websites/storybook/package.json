@@ -10,7 +10,7 @@
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^4.3.4",
-    "glob": "^11.0.0",
+    "glob": "^14.0.2",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "storybook": "^10.3.0",
