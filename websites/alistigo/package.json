@@ -11,8 +11,8 @@
   "dependencies": {
     "@alistigo/architecture": "workspace:*",
     "@astrojs/starlight": "^0.34.8",
-    "astro": "^5.18.2",
+    "astro": "^7.4.7",
     "mermaid": "^11.4.1",
-    "sharp": "^0.33.5"
+    "sharp": "^0.35.5"
   }
 }
